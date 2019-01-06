@@ -1,1 +1,1 @@
-All the programming assignments from [coursera](https://www.coursera.org/courses)
+All the programming assignments from the free courses site [coursera](https://www.coursera.org/courses).
